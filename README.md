@@ -7,4 +7,4 @@ Function
 4) Repeat Song
 
 The Layout Design of Music Player
-![Screenshot 2023-02-01 110931](https://user-images.githubusercontent.com/86345777/215935830-07cfc994-c4f7-421c-91c5-f2ad7a0d42d4.png)
+![Screenshot 2023-02-01 110931](https://github.com/ankitayelgatte-rgb/Music-player/blob/7c41be51f681028669e329ae62eef6310c81684b/Screenshot%202026-06-12%20190831.png)
